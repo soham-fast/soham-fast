@@ -98,6 +98,32 @@ A digital wellbeing platform and the home of experiential Reset Labs.
 
 ---
 
+---
+
+## 🏗️ Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/soham-fast">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=soham-fast&repo=soham-fast&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### 🧬 Cortiquant
+Working on a preventive mental wellbeing healthtech venture.
+
+### 💜 Cortoe
+Building a digital wellbeing platform with stress insights and experiential Reset Labs.
+
+### 💡 Currently Exploring
+- Python for Data Science
+- Machine Learning
+- Data Analytics
+- AI-powered applications
+
+
+
 ## 🌐 Let's Connect
 
 <div align="center">
