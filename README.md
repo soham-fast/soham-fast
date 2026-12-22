@@ -134,6 +134,12 @@ Building a digital wellbeing platform with stress insights and experiential Rese
 
 </div>
 
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=soham-fast&label=PROFILE+VIEWS&color=0EA5E9&style=for-the-badge" alt="Profile views" />
+</p>
+
+
 ---
 
 <div align="center">
