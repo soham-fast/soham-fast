@@ -102,25 +102,65 @@ A digital wellbeing platform and the home of experiential Reset Labs.
 
 ## 🏗️ Featured Projects
 
-<div align="center">
+## 🚀 Featured Data Science Projects
 
-<a href="https://github.com/soham-fast">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=soham-fast&repo=soham-fast&theme=tokyonight&hide_border=true" />
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+### 💳 Loan Repayment Prediction
 
-### 🧬 Cortiquant
-Working on a preventive mental wellbeing healthtech venture.
+Machine learning project predicting loan repayment based on borrower financial and demographic features.
 
-### 💜 Cortoe
-Building a digital wellbeing platform with stress insights and experiential Reset Labs.
+**Focus:** Classification · Data Preprocessing · EDA
 
-### 💡 Currently Exploring
-- Python for Data Science
-- Machine Learning
-- Data Analytics
-- AI-powered applications
+[View Repository →](https://github.com/soham-fast/Loan_Repayment_Prediction)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔢 Number Prediction
+
+End-to-end data science project using supervised learning models for number prediction.
+
+**Focus:** Python · EDA · Supervised ML
+
+[View Repository →](https://github.com/soham-fast/Number_Prediction)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📧 Spam Classification
+
+A machine learning project focused on spam classification.
+
+**Focus:** Classification · Machine Learning
+
+[View Repository →](https://github.com/soham-fast/Spam-_Classification)
+
+</td>
+<td width="50%" valign="top">
+
+### ❤️ Heart Failure
+
+Healthcare-focused data science project.
+
+**Focus:** Healthcare Analytics · Machine Learning
+
+[View Repository →](https://github.com/soham-fast/HEART_FAILURE)
+
+</td>
+</tr>
+</table>
+
+### 📊 Credit EDA
+
+Exploratory data analysis of credit-related data.
+
+[View Repository →](https://github.com/soham-fast/CREDIT_EDA)
+
 
 
 
